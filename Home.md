@@ -15,7 +15,7 @@ If you bought a prebuilt PCB from tynet.eu you can follow these step by step gui
 
 #### Quickstart Guide
 
-* HCPBridge [Quickstart ESPHome Firmware](https://github.com/Tysonpower/Tynet-HCPBridge/wiki/Quickstart:-ESPHome-based-Firmware)
+* HCPBridge [Quickstart ESPHome Firmware](https://github.com/Tysonpower/Tynet-HCPBridge/wiki/Quickstart-ESPHome-based-Firmware)
 
 
 #### Wan't to change or reflash the Firmware?
