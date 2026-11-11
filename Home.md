@@ -15,24 +15,23 @@ If you bought a prebuilt PCB from tynet.eu you can follow these step by step gui
 
 #### Quickstart Guide
 
-* HCPBridge [Quickstart ESPHome Firmware](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Quickstart:-ESPHome-based-Firmware)
+* HCPBridge [Quickstart ESPHome Firmware](https://github.com/Tysonpower/Tynet-HCPBridge/wiki/Quickstart:-ESPHome-based-Firmware)
 
 
 #### Wan't to change or reflash the Firmware?
 
-* [Upgrade or change Firmware](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Upgrade-Firmware)
+* [Upgrade or change Firmware](https://github.com/Tysonpower/Tynet-HCPBridge/wiki/Upgrade-Firmware)
 
 
 #### Wan't to connect more Sensors?
 
-* [Connecting Optional Sensors](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Connecting-Optional-Sensors)
+* [Connecting Optional Sensors](https://github.com/Tysonpower/Tynet-HCPBridge/wiki/Connecting-Optional-Sensors)
 
 <br>
 
 ## Firmware Information
 
-* [ESPHome based (Series 3 & 4)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/ESPHome-based-Firmware)
-* [Arduino based (Series 4 only)](https://github.com/Tysonpower/HCPBridgeMqtt_tynet/wiki/Arduino-based-Firmware)
+* [ESPHome based (Series 3 & 4)](https://github.com/Tysonpower/Tynet-HCPBridge/wiki/ESPHome-based-Firmware)
 
 
 <br>
