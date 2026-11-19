@@ -1,6 +1,10 @@
 # Hörmann HCPBridge for Home Assistant
 
-Here you can find all information about the HCP Bridge project.
+Bought a board from Tynet Shop? Then follow our Quickstart Guide:
+
+<br>
+
+### [HCPBridge Quickstart ESPHome Firmware](https://github.com/Tysonpower/Tynet-HCPBridge/wiki/Quickstart-ESPHome-based-Firmware)
 
 <br>
 
@@ -13,11 +17,6 @@ If you bought a prebuilt PCB from tynet.eu you can follow these step by step gui
 * Prebuilt PCB with HCPBridge Firmware installed (installed out of the box on tynet.eu PCBs)
 * USB-C power supply
 
-#### Quickstart Guide
-
-* HCPBridge [Quickstart ESPHome Firmware](https://github.com/Tysonpower/Tynet-HCPBridge/wiki/Quickstart-ESPHome-based-Firmware)
-
-
 #### Wan't to change or reflash the Firmware?
 
 * [Upgrade or change Firmware](https://github.com/Tysonpower/Tynet-HCPBridge/wiki/Upgrade-Firmware)
@@ -26,13 +25,6 @@ If you bought a prebuilt PCB from tynet.eu you can follow these step by step gui
 #### Wan't to connect more Sensors?
 
 * [Connecting Optional Sensors](https://github.com/Tysonpower/Tynet-HCPBridge/wiki/Connecting-Optional-Sensors)
-
-<br>
-
-## Firmware Information
-
-* [ESPHome based (Series 3 & 4)](https://github.com/Tysonpower/Tynet-HCPBridge/wiki/ESPHome-based-Firmware)
-
 
 <br>
 
