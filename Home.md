@@ -43,11 +43,8 @@ My HCP Bridge reconnects/reboots sometimes, how do i solve this?
 How can i relfash the firmware of my board?
 > Just use our web flasher, here are detailed instructions: [Upgrade or change Firmware](https://github.com/Tysonpower/Tynet-HCPBridge/wiki/Upgrade-Firmware)
 
-My garage door sometimes stops working (Error 04)
+My garage door sometimes stops working (Error 04/07)
 > This can be an issue with your wifi connection. Please check if the signal strenght is low or try the ESPHome Firmware.
 
 What is the user to login to the webUI?
 > The user is `admin`, password `tynet.eu` or the one you set.
-
-Some sensors in ESPHome show 0 values, is this an error?
-> Most Sensors are optional, it's normal that they show no useful data.
