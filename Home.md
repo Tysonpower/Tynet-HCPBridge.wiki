@@ -17,6 +17,8 @@ If you bought a prebuilt PCB from tynet.eu you can follow these step by step gui
 
 <br><br>
 
+## More guides
+
 #### Wan't to change or reflash the Firmware?
 
 * [Upgrade or change Firmware](https://github.com/Tysonpower/Tynet-HCPBridge/wiki/Upgrade-Firmware)
